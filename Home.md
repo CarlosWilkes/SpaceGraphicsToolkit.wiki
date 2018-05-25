@@ -1,7 +1,7 @@
 # DocGen
-Class title
-Hello 2
-Line 3
+Class title.
+Hello 2.
+Line 3.
 
 ### Derp
 Hello derp
