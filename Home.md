@@ -1,9 +1,19 @@
-# SgtCameraLook
-This component allows you to rotate the current GameObject based on mouse/finger drags
+# DocGen
+Class title
+Hello 2
+Line 3
 
-## 0.1f
-	This ### component allows you to rotate the current GameObject based on mouse/finger drags
-	The speed the camera rotates relative to the mouse/finger drag distance
+## Derp
+Hello derp
 
-10.0f
-	How quickly the rotation goes to the target value (-1 = instant)
+## Poop
+<NO COMMENTS>
+
+## Age
+Age test
+
+## MyMethod
+Hello There
+
+## [CONTEXT] MyMethod2
+Hello There
